@@ -5,7 +5,7 @@
 /* Anchos predefinidos que coinciden con los permitidos en el backend */
 const ALLOWED_WIDTHS = [150, 300, 480, 640, 800, 1024, 1200, 1600, 2400] as const;
 
-const OPTIMIZABLE_PREFIXES = ['/uploads/', '/assets/'] as const;
+const OPTIMIZABLE_PREFIXES = ['/uploads/', '/assets/', '/legacy-assets/'] as const;
 
 type AllowedWidth = typeof ALLOWED_WIDTHS[number];
 
